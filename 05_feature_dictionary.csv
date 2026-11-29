@@ -1,0 +1,171 @@
+column,group,meaning_or_formula,present_in
+Component1_fraction,original input,Volume share of the component in the blend,"FE1, FE2"
+Component2_fraction,original input,Volume share of the component in the blend,"FE1, FE2"
+Component3_fraction,original input,Volume share of the component in the blend,"FE1, FE2"
+Component4_fraction,original input,Volume share of the component in the blend,"FE1, FE2"
+Component5_fraction,original input,Volume share of the component in the blend,"FE1, FE2"
+Component1_Property1,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property1,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property1,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property1,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property1,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property2,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property2,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property2,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property2,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property2,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property3,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property3,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property3,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property3,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property3,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property4,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property4,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property4,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property4,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property4,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property5,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property5,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property5,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property5,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property5,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property6,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property6,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property6,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property6,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property6,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property7,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property7,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property7,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property7,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property7,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property8,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property8,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property8,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property8,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property8,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property9,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property9,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property9,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property9,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property9,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component1_Property10,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component2_Property10,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component3_Property10,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component4_Property10,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+Component5_Property10,original input,Component property from its Certificate of Analysis,"FE1, FE2"
+BlendProperty1,target,Blend property to predict,target
+BlendProperty2,target,Blend property to predict,target
+BlendProperty3,target,Blend property to predict,target
+BlendProperty4,target,Blend property to predict,target
+BlendProperty5,target,Blend property to predict,target
+BlendProperty6,target,Blend property to predict,target
+BlendProperty7,target,Blend property to predict,target
+BlendProperty8,target,Blend property to predict,target
+BlendProperty9,target,Blend property to predict,target
+BlendProperty10,target,Blend property to predict,target
+wavg1,FE1 engineered,sum over components i of fraction_i * Component_i_Property1,"FE1, FE2"
+wvar1,FE1 engineered,sum over i of fraction_i * (Property1_i - wavg1)^2,"FE1, FE2"
+wmax1,FE1 engineered,max of Property1 among components with fraction > 0,"FE1, FE2"
+wmin1,FE1 engineered,min of Property1 among components with fraction > 0,"FE1, FE2"
+wavg2,FE1 engineered,sum over components i of fraction_i * Component_i_Property2,"FE1, FE2"
+wvar2,FE1 engineered,sum over i of fraction_i * (Property2_i - wavg2)^2,"FE1, FE2"
+wmax2,FE1 engineered,max of Property2 among components with fraction > 0,"FE1, FE2"
+wmin2,FE1 engineered,min of Property2 among components with fraction > 0,"FE1, FE2"
+wavg3,FE1 engineered,sum over components i of fraction_i * Component_i_Property3,"FE1, FE2"
+wvar3,FE1 engineered,sum over i of fraction_i * (Property3_i - wavg3)^2,"FE1, FE2"
+wmax3,FE1 engineered,max of Property3 among components with fraction > 0,"FE1, FE2"
+wmin3,FE1 engineered,min of Property3 among components with fraction > 0,"FE1, FE2"
+wavg4,FE1 engineered,sum over components i of fraction_i * Component_i_Property4,"FE1, FE2"
+wvar4,FE1 engineered,sum over i of fraction_i * (Property4_i - wavg4)^2,"FE1, FE2"
+wmax4,FE1 engineered,max of Property4 among components with fraction > 0,"FE1, FE2"
+wmin4,FE1 engineered,min of Property4 among components with fraction > 0,"FE1, FE2"
+wavg5,FE1 engineered,sum over components i of fraction_i * Component_i_Property5,"FE1, FE2"
+wvar5,FE1 engineered,sum over i of fraction_i * (Property5_i - wavg5)^2,"FE1, FE2"
+wmax5,FE1 engineered,max of Property5 among components with fraction > 0,"FE1, FE2"
+wmin5,FE1 engineered,min of Property5 among components with fraction > 0,"FE1, FE2"
+wavg6,FE1 engineered,sum over components i of fraction_i * Component_i_Property6,"FE1, FE2"
+wvar6,FE1 engineered,sum over i of fraction_i * (Property6_i - wavg6)^2,"FE1, FE2"
+wmax6,FE1 engineered,max of Property6 among components with fraction > 0,"FE1, FE2"
+wmin6,FE1 engineered,min of Property6 among components with fraction > 0,"FE1, FE2"
+wavg7,FE1 engineered,sum over components i of fraction_i * Component_i_Property7,"FE1, FE2"
+wvar7,FE1 engineered,sum over i of fraction_i * (Property7_i - wavg7)^2,"FE1, FE2"
+wmax7,FE1 engineered,max of Property7 among components with fraction > 0,"FE1, FE2"
+wmin7,FE1 engineered,min of Property7 among components with fraction > 0,"FE1, FE2"
+wavg8,FE1 engineered,sum over components i of fraction_i * Component_i_Property8,"FE1, FE2"
+wvar8,FE1 engineered,sum over i of fraction_i * (Property8_i - wavg8)^2,"FE1, FE2"
+wmax8,FE1 engineered,max of Property8 among components with fraction > 0,"FE1, FE2"
+wmin8,FE1 engineered,min of Property8 among components with fraction > 0,"FE1, FE2"
+wavg9,FE1 engineered,sum over components i of fraction_i * Component_i_Property9,"FE1, FE2"
+wvar9,FE1 engineered,sum over i of fraction_i * (Property9_i - wavg9)^2,"FE1, FE2"
+wmax9,FE1 engineered,max of Property9 among components with fraction > 0,"FE1, FE2"
+wmin9,FE1 engineered,min of Property9 among components with fraction > 0,"FE1, FE2"
+wavg10,FE1 engineered,sum over components i of fraction_i * Component_i_Property10,"FE1, FE2"
+wvar10,FE1 engineered,sum over i of fraction_i * (Property10_i - wavg10)^2,"FE1, FE2"
+wmax10,FE1 engineered,max of Property10 among components with fraction > 0,"FE1, FE2"
+wmin10,FE1 engineered,min of Property10 among components with fraction > 0,"FE1, FE2"
+pair12,FE2 engineered,Component1_fraction * Component2_fraction,FE2
+pair13,FE2 engineered,Component1_fraction * Component3_fraction,FE2
+pair14,FE2 engineered,Component1_fraction * Component4_fraction,FE2
+pair15,FE2 engineered,Component1_fraction * Component5_fraction,FE2
+pair23,FE2 engineered,Component2_fraction * Component3_fraction,FE2
+pair24,FE2 engineered,Component2_fraction * Component4_fraction,FE2
+pair25,FE2 engineered,Component2_fraction * Component5_fraction,FE2
+pair34,FE2 engineered,Component3_fraction * Component4_fraction,FE2
+pair35,FE2 engineered,Component3_fraction * Component5_fraction,FE2
+pair45,FE2 engineered,Component4_fraction * Component5_fraction,FE2
+fsq1,FE2 engineered,Component1_fraction squared,FE2
+prod1_1,FE2 engineered,Component1_fraction * Component1_Property1,FE2
+prod1_2,FE2 engineered,Component1_fraction * Component1_Property2,FE2
+prod1_3,FE2 engineered,Component1_fraction * Component1_Property3,FE2
+prod1_4,FE2 engineered,Component1_fraction * Component1_Property4,FE2
+prod1_5,FE2 engineered,Component1_fraction * Component1_Property5,FE2
+prod1_6,FE2 engineered,Component1_fraction * Component1_Property6,FE2
+prod1_7,FE2 engineered,Component1_fraction * Component1_Property7,FE2
+prod1_8,FE2 engineered,Component1_fraction * Component1_Property8,FE2
+prod1_9,FE2 engineered,Component1_fraction * Component1_Property9,FE2
+prod1_10,FE2 engineered,Component1_fraction * Component1_Property10,FE2
+fsq2,FE2 engineered,Component2_fraction squared,FE2
+prod2_1,FE2 engineered,Component2_fraction * Component2_Property1,FE2
+prod2_2,FE2 engineered,Component2_fraction * Component2_Property2,FE2
+prod2_3,FE2 engineered,Component2_fraction * Component2_Property3,FE2
+prod2_4,FE2 engineered,Component2_fraction * Component2_Property4,FE2
+prod2_5,FE2 engineered,Component2_fraction * Component2_Property5,FE2
+prod2_6,FE2 engineered,Component2_fraction * Component2_Property6,FE2
+prod2_7,FE2 engineered,Component2_fraction * Component2_Property7,FE2
+prod2_8,FE2 engineered,Component2_fraction * Component2_Property8,FE2
+prod2_9,FE2 engineered,Component2_fraction * Component2_Property9,FE2
+prod2_10,FE2 engineered,Component2_fraction * Component2_Property10,FE2
+fsq3,FE2 engineered,Component3_fraction squared,FE2
+prod3_1,FE2 engineered,Component3_fraction * Component3_Property1,FE2
+prod3_2,FE2 engineered,Component3_fraction * Component3_Property2,FE2
+prod3_3,FE2 engineered,Component3_fraction * Component3_Property3,FE2
+prod3_4,FE2 engineered,Component3_fraction * Component3_Property4,FE2
+prod3_5,FE2 engineered,Component3_fraction * Component3_Property5,FE2
+prod3_6,FE2 engineered,Component3_fraction * Component3_Property6,FE2
+prod3_7,FE2 engineered,Component3_fraction * Component3_Property7,FE2
+prod3_8,FE2 engineered,Component3_fraction * Component3_Property8,FE2
+prod3_9,FE2 engineered,Component3_fraction * Component3_Property9,FE2
+prod3_10,FE2 engineered,Component3_fraction * Component3_Property10,FE2
+fsq4,FE2 engineered,Component4_fraction squared,FE2
+prod4_1,FE2 engineered,Component4_fraction * Component4_Property1,FE2
+prod4_2,FE2 engineered,Component4_fraction * Component4_Property2,FE2
+prod4_3,FE2 engineered,Component4_fraction * Component4_Property3,FE2
+prod4_4,FE2 engineered,Component4_fraction * Component4_Property4,FE2
+prod4_5,FE2 engineered,Component4_fraction * Component4_Property5,FE2
+prod4_6,FE2 engineered,Component4_fraction * Component4_Property6,FE2
+prod4_7,FE2 engineered,Component4_fraction * Component4_Property7,FE2
+prod4_8,FE2 engineered,Component4_fraction * Component4_Property8,FE2
+prod4_9,FE2 engineered,Component4_fraction * Component4_Property9,FE2
+prod4_10,FE2 engineered,Component4_fraction * Component4_Property10,FE2
+fsq5,FE2 engineered,Component5_fraction squared,FE2
+prod5_1,FE2 engineered,Component5_fraction * Component5_Property1,FE2
+prod5_2,FE2 engineered,Component5_fraction * Component5_Property2,FE2
+prod5_3,FE2 engineered,Component5_fraction * Component5_Property3,FE2
+prod5_4,FE2 engineered,Component5_fraction * Component5_Property4,FE2
+prod5_5,FE2 engineered,Component5_fraction * Component5_Property5,FE2
+prod5_6,FE2 engineered,Component5_fraction * Component5_Property6,FE2
+prod5_7,FE2 engineered,Component5_fraction * Component5_Property7,FE2
+prod5_8,FE2 engineered,Component5_fraction * Component5_Property8,FE2
+prod5_9,FE2 engineered,Component5_fraction * Component5_Property9,FE2
+prod5_10,FE2 engineered,Component5_fraction * Component5_Property10,FE2
