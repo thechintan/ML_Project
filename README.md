@@ -6,6 +6,8 @@ This is a college machine learning project that predicts **10 continuous fuel-bl
 
 The project uses the Shell fuel-blend dataset and formulates the problem as a **multi-output regression** task:
 
+## fuel_blend_pipeline_v2_final is the final model
+
 - **Training rows:** 2,000
 - **Input features:** 55
 - **Prediction targets:** 10
